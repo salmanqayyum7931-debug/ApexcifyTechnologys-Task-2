@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "question": "How long does shipping take and how can I track my order?",
+    "alternates": [
+      "track my package",
+      "shipping status",
+      "when will my order arrive",
+      "delivery time",
+      "shipping tracker",
+      "track order status"
+    ],
+    "answer": "Standard shipping takes 3-5 business days. Once your order has shipped, you will receive an email containing a tracking link to monitor your package in real-time."
+  },
+  {
+    "id": 2,
+    "question": "What is your return policy?",
+    "alternates": [
+      "how to return an item",
+      "can I return this",
+      "return policy and cost",
+      "send item back",
+      "returning a product"
+    ],
+    "answer": "We offer a 30-day return policy on all unused items in their original packaging. Return shipping is free, and you can print a prepaid return label from our Returns Center."
+  },
+  {
+    "id": 3,
+    "question": "What payment methods do you accept?",
+    "alternates": [
+      "how do I pay",
+      "accepted payment methods",
+      "do you take PayPal",
+      "credit card options",
+      "payment support"
+    ],
+    "answer": "We accept all major credit and debit cards (Visa, MasterCard, American Express, Discover), as well as PayPal, Apple Pay, and Google Pay."
+  },
+  {
+    "id": 4,
+    "question": "Can I cancel or change my order after placing it?",
+    "alternates": [
+      "cancel my order",
+      "change delivery address",
+      "modify order details",
+      "stop shipment",
+      "cancel purchase"
+    ],
+    "answer": "You can cancel or modify your order within 30 minutes of placing it. After that window, the order is sent to our warehouse for packing and shipping, and cannot be changed."
+  },
+  {
+    "id": 5,
+    "question": "How long does it take to get a refund?",
+    "answer": "Once we receive and inspect your return, refunds are processed within 5-7 business days. The refund will be credited back to your original payment method.",
+    "alternates": [
+      "refund status",
+      "when will I get my money back",
+      "refund processing time",
+      "returns refund",
+      "how long for refund"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How do I reset my account password?",
+    "alternates": [
+      "forgot password",
+      "change password",
+      "cannot log in",
+      "reset account access",
+      "retrieve account"
+    ],
+    "answer": "To reset your password, click the 'Forgot Password' link on the login page. Enter your email address, and we will send you a secure link to create a new password."
+  }
+]
